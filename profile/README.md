@@ -1,5 +1,8 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/CarapaceHQ/.github/main/profile/assets/carapace-logo.png" alt="Carapace" width="760" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/CarapaceHQ/.github/main/profile/assets/carapace-stacked-v2-reverse.png">
+    <img src="https://raw.githubusercontent.com/CarapaceHQ/.github/main/profile/assets/carapace-stacked-v2.png" alt="Carapace" width="280">
+  </picture>
 </p>
 
 Carapace helps developers and operators detect suspicious or abusive agent behavior before it becomes a production incident.
